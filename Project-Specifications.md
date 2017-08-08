@@ -1,23 +1,21 @@
-# Project Specifications
-
-## Supported Platforms and Chosen Framework
+# Supported Platforms and Chosen Framework
 
 TBD
 
-## Project Requirements
+# Project Requirements
 
-### User Interface
-
-TBD
-
-### Features
+## User Interface
 
 TBD
 
-### Persistence
+## Features
 
 TBD
 
-### Security
+## Persistence
+
+TBD
+
+## Security
 
 TBD
