@@ -1,21 +1,13 @@
-# Supported Platforms and Chosen Framework
+# Supported Platforms and Chosen Framework(s)
 
-TBD
+## Platforms
+
+Web, iOS, Android
+
+## Front-End
+
+Vue.js
 
 # Project Requirements
 
-## User Interface
-
-TBD
-
-## Features
-
-TBD
-
-## Persistence
-
-TBD
-
-## Security
-
-TBD
+A Trello link to the current progress of the project will be shown here.
